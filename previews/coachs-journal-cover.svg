@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="1050" viewBox="0 0 700 1050" role="img" aria-label="Coach&#x27;s Journal cover">
+  <rect width="700" height="1050" fill="#1F2A1C"/>
+  <text x="80" y="100" fill="#ffffff" font-family="Arial, sans-serif" font-size="15" letter-spacing="2.5">JOURNALS GARDEN</text>
+  <rect x="80" y="118" width="540" height="2" fill="#C4A35A"/>
+  <text x="80" y="400" fill="#ffffff" font-family="Georgia, Times, serif" font-size="68" font-weight="600">Coach&#x27;s Journal</text>
+  <text x="80" y="506" fill="#ffffff" font-family="Georgia, Times, serif" font-size="22" font-style="italic">Plans, lineups, and the long view of a season.</text>
+  <rect x="80" y="820" width="540" height="100" fill="none" stroke="#C4A35A" stroke-width="2"/>
+  <text x="350" y="878" fill="#C4A35A" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="2">YOUR LOGO HERE</text>
+  <text x="80" y="970" fill="#ffffff" font-family="Arial, sans-serif" font-size="14">Custom covers for churches, schools, and teams</text>
+</svg>
